@@ -9,5 +9,5 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Paleisti testą
-        run: ./oras-testas.sh
+        run: ./oras-testas.sh 10
         working-directory: failai
